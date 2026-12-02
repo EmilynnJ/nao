@@ -12,7 +12,7 @@
 		"format": "prettier --write ."
 	},
 	"dependencies": {
-		"@ai-sdk/react": "^3.0.99",
+		"@ai-sdk/react": "^3.0.344",
 		"@better-auth/oauth-provider": "^1.6.3",
 		"@dnd-kit/core": "^6.3.1",
 		"@dnd-kit/sortable": "^10.0.0",
@@ -44,8 +44,8 @@
 		"@tiptap/starter-kit": "^3.20.0",
 		"@trpc/client": "^11.8.1",
 		"@trpc/tanstack-react-query": "^11.8.1",
-		"ai": "^6.0.97",
-		"better-auth": "^1.6.3",
+		"ai": "^6.0.341",
+		"better-auth": "^1.7.7",
 		"class-variance-authority": "^0.7.1",
 		"clsx": "^2.1.1",
 		"cmdk": "^1.1.1",
@@ -86,9 +86,9 @@
 		"prettier": "^3.5.3",
 		"tw-animate-css": "^1.4.0",
 		"typescript": "^5.7.2",
-		"vite": "^7.1.7",
+		"vite": "^7.3.8",
 		"vite-plugin-svgr": "^4.5.0",
-		"vitest": "^3.0.5",
+		"vitest": "^4.1.11",
 		"web-vitals": "^5.1.0"
 	}
 }
